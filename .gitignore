@@ -10,4 +10,5 @@ node_modules/
 *.tmpwrite
 __pycache__/
 assets/audios/_gerar_audios.py
+assets/audios/_fix_audio_pos.py
 assets/audios/__pycache__/
