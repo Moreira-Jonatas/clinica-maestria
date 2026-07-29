@@ -5,6 +5,7 @@
   position: relative;
   overflow: hidden;
   background: linear-gradient(135deg, var(--cor-bege) 0%, #EDE9E2 100%);
+  padding: 40px 0 var(--espaco-xl);
 }
 
 .hero-home .container {
@@ -12,6 +13,7 @@
   grid-template-columns: 1fr 1fr;
   gap: var(--espaco-xl);
   align-items: center;
+  width: 100%;
 }
 
 .hero-home-badge {
@@ -250,10 +252,12 @@
 
 @media (max-width: 768px) {
   .hero-home .container { grid-template-columns: 1fr; }
-  .hero-home { min-height: auto; padding: 100px 0 var(--espaco-lg); }
-  .hero-home h1 { font-size: 2.5rem; }
+  .hero-home { min-height: auto; padding: var(--espaco-md) 0 var(--espaco-lg); }
+  .hero-home h1 { font-size: 2.1rem; }
   .hero-home-imagem { order: -1; }
-  .hero-home-imagem img { height: 280px; }
+  .hero-home-imagem img { height: 240px; }
+  .hero-home-conteudo,
+  .hero-home-imagem { min-width: 0; max-width: 100%; }
   .diferenciais-grid { grid-template-columns: 1fr; }
   .numeros-grid { grid-template-columns: repeat(2, 1fr); }
   .numero-item h3 { font-size: 2rem; }
