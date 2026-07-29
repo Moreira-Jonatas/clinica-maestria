@@ -1460,3 +1460,126 @@ ul { list-style: none; }
   .hero-acoes { flex-direction: column; }
   .btn { width: 100%; }
 }
+
+/* SCROLL REVEAL */
+section:not(.hero-home) {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+section.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+.animar {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.animar.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* audio-leitura-player */
+.audio-leitura {
+  background: var(--cor-branco, #fff);
+  border: 1px solid rgba(45, 74, 45, 0.12);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(45, 74, 45, 0.06);
+  margin: 0 0 1.5rem;
+  padding: 1rem 1.25rem;
+}
+.audio-leitura-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  max-width: 720px;
+}
+.audio-leitura-label {
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--cor-secundaria, #2D4A2D);
+}
+.audio-leitura-shell {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 48px;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid rgba(45, 74, 45, 0.14);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fbfaf7 0%, #f3f0ea 100%);
+  color: var(--cor-secundaria, #2D4A2D);
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+}
+.audio-leitura-shell:hover,
+.audio-leitura-shell:focus-visible {
+  border-color: rgba(45, 74, 45, 0.35);
+  box-shadow: 0 4px 14px rgba(45, 74, 45, 0.1);
+  outline: none;
+}
+.audio-leitura-shell:active {
+  transform: scale(0.995);
+}
+.audio-leitura-shell.is-loading {
+  opacity: 0.75;
+  cursor: wait;
+  pointer-events: none;
+}
+.audio-leitura-play {
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--cor-secundaria, #2D4A2D);
+  color: #fff;
+  font-size: 0.85rem;
+  line-height: 1;
+}
+.audio-leitura-play svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+  margin-left: 2px;
+}
+.audio-leitura-track {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+.audio-leitura-bar {
+  display: block;
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(45, 74, 45, 0.28) 0 18%, rgba(45, 74, 45, 0.12) 18% 100%);
+}
+.audio-leitura-hint {
+  font-size: 0.82rem;
+  color: var(--cor-cinza, #6b6b6b);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.audio-leitura audio {
+  width: 100%;
+  height: 40px;
+}
+.audio-leitura audio[hidden] {
+  display: none !important;
+}
+@media (max-width: 768px) {
+  .audio-leitura { margin-bottom: 1rem; padding: 0.85rem 1rem; }
+  .audio-leitura-shell { min-height: 46px; padding: 0.5rem 0.7rem; }
+}
+

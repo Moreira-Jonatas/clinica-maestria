@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
@@ -177,6 +177,22 @@
 
   <main class="busca-pagina">
     <div class="container">
+    <div class="audio-leitura" data-src="../assets/audios/busca.mp3" role="region" aria-label="Leitura em áudio desta página">
+      <div class="audio-leitura-inner">
+        <span class="audio-leitura-label">Ouça a leitura desta página</span>
+        <button type="button" class="audio-leitura-shell" aria-label="Carregar e ouvir a leitura desta página">
+          <span class="audio-leitura-play" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false"><path d="M8 5v14l11-7z"/></svg>
+          </span>
+          <span class="audio-leitura-track">
+            <span class="audio-leitura-bar" aria-hidden="true"></span>
+            <span class="audio-leitura-hint">Clique para ouvir — o áudio só carrega agora</span>
+          </span>
+        </button>
+        <audio controls preload="none" controlslist="nodownload" hidden></audio>
+      </div>
+    </div>
+
       <h1>Busca</h1>
 
       <div class="busca-input-wrapper">
@@ -193,7 +209,7 @@
       <div class="footer-grid">
         <div class="footer-col">
           <h4>Clínica Maestria</h4>
-          <p>Evolução com método e propósito.<br>Fonoaudiologia e Pedagogia em Hortolândia/SP.</p>
+          <p>Evolução com método e propósito.<br>Neurodesenvolvimento e terapias integradas em Hortolândia/SP.</p>
         </div>
         <div class="footer-col">
           <h4>Serviços</h4>
@@ -229,23 +245,23 @@
   <script src="../js/menu.js" defer></script>
   <script>
     var PAGINAS = [
-      { url: "index.html", titulo: "Cl\u00ednica Maestria - Fonoaudiologia e Pedagogia em Hortol\u00e2ndia", desc: "Cl\u00ednica Maestria - Hortol\u00e2ndia/SP. Fonoaudiologia, Pedagogia e terapias integradas para crian\u00e7as e idosos. Evolu\u00e7\u00e3o com m\u00e9todo e prop\u00f3sito.", keywords: "cl\u00ednica maestria fonoaudiologia Pedagogia hortol\u00e2ndia" },
+      { url: "index.html", titulo: "Cl\u00ednica Maestria - Neurodesenvolvimento e Terapias Integradas em Hortol\u00e2ndia", desc: "Cl\u00ednica Maestria - Hortol\u00e2ndia/SP. Cl\u00ednica multidisciplinar de neurodesenvolvimento e terapias integradas para crian\u00e7as, adolescentes e fam\u00edlias. Evolu\u00e7\u00e3o com m\u00e9todo e prop\u00f3sito.", keywords: "cl\u00ednica maestria neurodesenvolvimento terapias integradas hortol\u00e2ndia" },
       { url: "404.html", titulo: "P\u00e1gina n\u00e3o encontrada - Cl\u00ednica Maestria", desc: "P\u00e1gina n\u00e3o encontrada - Cl\u00ednica Maestria. Volte para a p\u00e1gina inicial e conhe\u00e7a nossos servi\u00e7os.", keywords: "404 erro p\u00e1gina n\u00e3o encontrada" },
       { url: "contato/index.html", titulo: "Contato - Cl\u00ednica Maestria", desc: "Entre em contato com a Cl\u00ednica Maestria em Hortol\u00e2ndia/SP. WhatsApp, telefone, endere\u00e7o e formul\u00e1rio de contato.", keywords: "contato telefone endere\u00e7o whatsapp hortol\u00e2ndia" },
       { url: "equipe/index.html", titulo: "Equipe - Cl\u00ednica Maestria", desc: "Conhe\u00e7a a equipe multidisciplinar da Cl\u00ednica Maestria em Hortol\u00e2ndia/SP. Fonoaudi\u00f3logos, Pedagogos, Terapeuta Ocupacional e mais.", keywords: "equipe fonoaudi\u00f3logo Pedagogo terapeuta ocupacional" },
       { url: "politica-de-privacidade.html", titulo: "Pol\u00edtica de Privacidade - Cl\u00ednica Maestria", desc: "Pol\u00edtica de Privacidade da Cl\u00ednica Maestria. Saiba como tratamos seus dados pessoais conforme a LGPD.", keywords: "privacidade dados lgpd pol\u00edtica" },
       { url: "termos-de-uso.html", titulo: "Termos de Uso - Cl\u00ednica Maestria", desc: "Termos de Uso do site da Cl\u00ednica Maestria. Condi\u00e7\u00f5es gerais para navega\u00e7\u00e3o e utiliza\u00e7\u00e3o dos nossos servi\u00e7os.", keywords: "termos uso condi\u00e7\u00f5es navega\u00e7\u00e3o" },
       { url: "servicos/transtornos-neurodesenvolvimento/index.html", titulo: "Transtornos do Neurodesenvolvimento - Cl\u00ednica Maestria", desc: "Atendimento especializado em Autismo (TEA), TDAH, S\u00edndrome de Down e S\u00edndromes Raras em Hortol\u00e2ndia/SP.", keywords: "neurodesenvolvimento autismo tea tdah down s\u00edndromes raras" },
-      { url: "servicos/transtornos-neurodesenvolvimento/autismo.html", titulo: "Autismo (TEA) - Cl\u00ednica Maestria", desc: "Autismo (TEA) - Atendimento especializado em Fonoaudiologia e Pedagogia para crian\u00e7as com Transtorno do Espectro Autista em Hortol\u00e2ndia/SP.", keywords: "autismo tea espectro autista fonoaudiologia Pedagogia" },
-      { url: "servicos/transtornos-neurodesenvolvimento/sindrome-down.html", titulo: "S\u00edndrome de Down - Cl\u00ednica Maestria", desc: "S\u00edndrome de Down - Atendimento neuroafirmativo em Fonoaudiologia e Pedagogia para crian\u00e7as com T21 em Hortol\u00e2ndia/SP.", keywords: "s\u00edndrome down t21 trissomia fonoaudiologia" },
-      { url: "servicos/transtornos-neurodesenvolvimento/sindromes-raras.html", titulo: "S\u00edndromes Raras - Cl\u00ednica Maestria", desc: "S\u00edndromes Raras - Atendimento individualizado em Fonoaudiologia e Pedagogia para crian\u00e7as com s\u00edndromes gen\u00e9ticas raras em Hortol\u00e2ndia/SP.", keywords: "s\u00edndromes raras williams angelman rett x-fr\u00e1gil gen\u00e9tica" },
-      { url: "servicos/transtornos-neurodesenvolvimento/tdah.html", titulo: "TDAH - Cl\u00ednica Maestria", desc: "TDAH - Atendimento especializado em Fonoaudiologia e Pedagogia para crian\u00e7as com Transtorno do D\u00e9ficit de Aten\u00e7\u00e3o com Hiperatividade em Hortol\u00e2ndia/SP.", keywords: "tdah d\u00e9ficit aten\u00e7\u00e3o hiperatividade fonoaudiologia Pedagogia" },
-      { url: "servicos/dificuldades-aprendizagem/index.html", titulo: "Dificuldades de Aprendizagem - Cl\u00ednica Maestria", desc: "Dificuldades de Aprendizagem - Fonoaudiologia e Pedagogia para dislexia, discalculia e outras dificuldades em Hortol\u00e2ndia/SP.", keywords: "aprendizagem dislexia discalculia dificuldade fonoaudiologia" },
-      { url: "servicos/dificuldades-aprendizagem/dificuldade-aprendizagem.html", titulo: "Dificuldade de Aprendizagem - Cl\u00ednica Maestria", desc: "Dificuldade de Aprendizagem - Fonoaudiologia e Pedagogia para identificar e superar dificuldades no processo de aprender em Hortol\u00e2ndia/SP.", keywords: "dificuldade aprender escola leitura escrita fonoaudiologia" },
-      { url: "servicos/dificuldades-aprendizagem/dificuldade-compreensao.html", titulo: "Dificuldade de Compreens\u00e3o - Cl\u00ednica Maestria", desc: "Dificuldade de Compreens\u00e3o - Fonoaudiologia e Pedagogia para crian\u00e7as com dificuldade de compreens\u00e3o em Hortol\u00e2ndia/SP.", keywords: "compreens\u00e3o entendimento interpreta\u00e7\u00e3o processamento auditivo" },
-      { url: "servicos/dificuldades-aprendizagem/dificuldade-memoria.html", titulo: "Dificuldade de Mem\u00f3ria - Cl\u00ednica Maestria", desc: "Dificuldade de Mem\u00f3ria - Fonoaudiologia e Pedagogia para crian\u00e7as com dificuldades de mem\u00f3ria em Hortol\u00e2ndia/SP.", keywords: "mem\u00f3ria mem\u00f3ria trabalho cognitivo estimula\u00e7\u00e3o" },
-      { url: "servicos/dificuldades-aprendizagem/discalculia.html", titulo: "Discalculia - Cl\u00ednica Maestria", desc: "Discalculia - Fonoaudiologia e Pedagogia para crian\u00e7as com discalculia em Hortol\u00e2ndia/SP. Material concreto e estrat\u00e9gias l\u00f3gico-matem\u00e1ticas.", keywords: "discalculia matem\u00e1tica n\u00fameros c\u00e1lculo racioc\u00ednio l\u00f3gico" },
-      { url: "servicos/dificuldades-aprendizagem/dislexia.html", titulo: "Dislexia - Cl\u00ednica Maestria", desc: "Dislexia - Fonoaudiologia e Pedagogia para crian\u00e7as com dislexia em Hortol\u00e2ndia/SP. Interven\u00e7\u00e3o fonol\u00f3gica e estrat\u00e9gias multissensoriais.", keywords: "dislexia leitura escrita alfabetiza\u00e7\u00e3o fonologia" },
+      { url: "servicos/transtornos-neurodesenvolvimento/autismo.html", titulo: "Autismo (TEA) - Cl\u00ednica Maestria", desc: "Autismo (TEA) - Cuidado multidisciplinar para crian\u00e7as com Transtorno do Espectro Autista em Hortol\u00e2ndia/SP.", keywords: "autismo tea espectro autista fonoaudiologia Pedagogia" },
+      { url: "servicos/transtornos-neurodesenvolvimento/sindrome-down.html", titulo: "S\u00edndrome de Down - Cl\u00ednica Maestria", desc: "S\u00edndrome de Down - Cuidado multidisciplinar neuroafirmativo para crian\u00e7as com T21 em Hortol\u00e2ndia/SP.", keywords: "s\u00edndrome down t21 trissomia fonoaudiologia" },
+      { url: "servicos/transtornos-neurodesenvolvimento/sindromes-raras.html", titulo: "S\u00edndromes Raras - Cl\u00ednica Maestria", desc: "S\u00edndromes Raras - Cuidado multidisciplinar individualizado para crian\u00e7as com s\u00edndromes gen\u00e9ticas raras em Hortol\u00e2ndia/SP.", keywords: "s\u00edndromes raras williams angelman rett x-fr\u00e1gil gen\u00e9tica" },
+      { url: "servicos/transtornos-neurodesenvolvimento/tdah.html", titulo: "TDAH - Cl\u00ednica Maestria", desc: "TDAH - Cuidado multidisciplinar para crian\u00e7as com TDAH em Hortol\u00e2ndia/SP.", keywords: "tdah d\u00e9ficit aten\u00e7\u00e3o hiperatividade fonoaudiologia Pedagogia" },
+      { url: "servicos/dificuldades-aprendizagem/index.html", titulo: "Dificuldades de Aprendizagem - Cl\u00ednica Maestria", desc: "Dificuldades de Aprendizagem - Equipe multidisciplinar para dislexia, discalculia e outras dificuldades em Hortol\u00e2ndia/SP.", keywords: "aprendizagem dislexia discalculia dificuldade fonoaudiologia" },
+      { url: "servicos/dificuldades-aprendizagem/dificuldade-aprendizagem.html", titulo: "Dificuldade de Aprendizagem - Cl\u00ednica Maestria", desc: "Dificuldade de Aprendizagem - Equipe multidisciplinar para identificar e superar dificuldades no processo de aprender em Hortol\u00e2ndia/SP.", keywords: "dificuldade aprender escola leitura escrita fonoaudiologia" },
+      { url: "servicos/dificuldades-aprendizagem/dificuldade-compreensao.html", titulo: "Dificuldade de Compreens\u00e3o - Cl\u00ednica Maestria", desc: "Dificuldade de Compreens\u00e3o - Equipe multidisciplinar para crian\u00e7as com dificuldade de compreens\u00e3o em Hortol\u00e2ndia/SP.", keywords: "compreens\u00e3o entendimento interpreta\u00e7\u00e3o processamento auditivo" },
+      { url: "servicos/dificuldades-aprendizagem/dificuldade-memoria.html", titulo: "Dificuldade de Mem\u00f3ria - Cl\u00ednica Maestria", desc: "Dificuldade de Mem\u00f3ria - Equipe multidisciplinar para crian\u00e7as com dificuldades de mem\u00f3ria em Hortol\u00e2ndia/SP.", keywords: "mem\u00f3ria mem\u00f3ria trabalho cognitivo estimula\u00e7\u00e3o" },
+      { url: "servicos/dificuldades-aprendizagem/discalculia.html", titulo: "Discalculia - Cl\u00ednica Maestria", desc: "Discalculia - Equipe multidisciplinar para crian\u00e7as com discalculia em Hortol\u00e2ndia/SP. Material concreto e estrat\u00e9gias l\u00f3gico-matem\u00e1ticas.", keywords: "discalculia matem\u00e1tica n\u00fameros c\u00e1lculo racioc\u00ednio l\u00f3gico" },
+      { url: "servicos/dificuldades-aprendizagem/dislexia.html", titulo: "Dislexia - Cl\u00ednica Maestria", desc: "Dislexia - Equipe multidisciplinar para crian\u00e7as com dislexia em Hortol\u00e2ndia/SP. Interven\u00e7\u00e3o fonol\u00f3gica e estrat\u00e9gias multissensoriais.", keywords: "dislexia leitura escrita alfabetiza\u00e7\u00e3o fonologia" },
       { url: "servicos/dificuldades-comunicacao/index.html", titulo: "Dificuldades de Comunica\u00e7\u00e3o - Cl\u00ednica Maestria", desc: "Dificuldades de comunica\u00e7\u00e3o infantil: atraso na fala, troca de letras, apraxia, gagueira e motricidade oral. Fonoaudiologia em Hortol\u00e2ndia/SP.", keywords: "comunica\u00e7\u00e3o fala atraso troca letras gagueira apraxia" },
       { url: "servicos/dificuldades-comunicacao/apraxia-fala.html", titulo: "Apraxia de Fala - Cl\u00ednica Maestria", desc: "Apraxia de fala infantil: tratamento fonoaudiol\u00f3gico em Hortol\u00e2ndia/SP. Transtorno motor da fala que afeta o planejamento dos movimentos para falar.", keywords: "apraxia fala motor planejamento movimentos fonoaudiologia" },
       { url: "servicos/dificuldades-comunicacao/atraso-troca-fala.html", titulo: "Atraso na Fala e Troca de Letras - Cl\u00ednica Maestria", desc: "Atraso na fala e troca de letras na inf\u00e2ncia: tratamento fonoaudiol\u00f3gico em Hortol\u00e2ndia/SP. Interven\u00e7\u00e3o precoce para desenvolvimento da comunica\u00e7\u00e3o.", keywords: "atraso fala troca letras infantil fonoaudiologia" },

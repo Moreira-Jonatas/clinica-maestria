@@ -7,7 +7,74 @@ document.addEventListener('DOMContentLoaded', function() {
   initCounter();
   initBuscaSite();
   initBlogSearch();
+  initAudioLeitura();
 });
+
+function initAudioLeitura() {
+  document.querySelectorAll('.audio-leitura').forEach(function(box) {
+    var src = box.getAttribute('data-src');
+    if (!src) return;
+
+    var shell = box.querySelector('.audio-leitura-shell');
+    var audio = box.querySelector('audio');
+    var hint = box.querySelector('.audio-leitura-hint');
+    if (!shell || !audio) return;
+
+    var loading = false;
+    var loaded = false;
+
+    function setHint(text) {
+      if (hint) hint.textContent = text;
+    }
+
+    function activatePlayer() {
+      if (loading) return;
+      if (loaded) {
+        audio.play().catch(function() {});
+        return;
+      }
+
+      loading = true;
+      shell.classList.add('is-loading');
+      setHint('Carregando áudio...');
+      shell.setAttribute('aria-busy', 'true');
+
+      audio.preload = 'auto';
+      audio.src = src;
+
+      var onReady = function() {
+        if (loaded) return;
+        loaded = true;
+        loading = false;
+        shell.hidden = true;
+        shell.setAttribute('aria-hidden', 'true');
+        audio.hidden = false;
+        audio.removeAttribute('hidden');
+        audio.play().catch(function() {});
+      };
+
+      var onError = function() {
+        loading = false;
+        loaded = false;
+        shell.classList.remove('is-loading');
+        shell.removeAttribute('aria-busy');
+        setHint('Não foi possível carregar. Toque para tentar de novo.');
+      };
+
+      audio.addEventListener('canplay', onReady, { once: true });
+      audio.addEventListener('error', onError, { once: true });
+      audio.load();
+    }
+
+    shell.addEventListener('click', activatePlayer);
+    shell.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        activatePlayer();
+      }
+    });
+  });
+}
 
 function initNavbar() {
   const toggle = document.querySelector('.menu-toggle');
@@ -73,11 +140,12 @@ function initAnimations() {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         entry.target.classList.add('visivel');
+        observer.unobserve(entry.target);
       }
     });
   }, { threshold: 0.1 });
 
-  document.querySelectorAll('.animar').forEach(el => observer.observe(el));
+  document.querySelectorAll('.animar, section').forEach(el => observer.observe(el));
 }
 
 function initForm() {
