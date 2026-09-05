@@ -1,0 +1,46 @@
+# Clínica Maestria - Fala, Linguagem e Aprendizagem
+
+> Clínica multidisciplinar especializada em desenvolvimento infantil, fala, linguagem e aprendizagem em Hortolândia - SP, liderada pela Dra. Rute Silvia Moreira Santiago.
+
+## Resumo e Identidade
+- **Nome Institucional:** Clínica Maestria (Maestria Clinica de Especialidades LTDA)
+- **CNPJ:** 52.668.454/0001-39
+- **Diretora Clínica:** Dra. Rute Silvia Moreira Santiago (Fonoaudióloga pela PUC Campinas e Pedagoga pela Unicamp)
+- **Localização:** R. 7 de Setembro, 493 - Parque Ortolândia, Hortolândia - SP, CEP 13184-180
+- **Contato WhatsApp / Telefone:** (19) 99648-2242
+- **E-mail:** drarutesantiago@gmail.com
+- **Website:** https://www.clinicamaestria.com.br/
+
+## Especialidades e Serviços
+- **Fonoaudiologia:** Avaliação e tratamento de fala, linguagem, apraxia de fala, atraso de fala, gagueira e motricidade orofacial.
+- **Neuropsicologia:** Avaliação neuropsicológica aprofundada de funções cognitivas, memória, atenção e funções executivas.
+- **Terapia Ocupacional (TO):** Integração sensorial, coordenação motora fina/ampla e autonomia nas atividades diárias.
+- **Psicologia (Infantojuvenil, Infantil e Adulto):** Intervenção comportamental baseada na ciência ABA (Análise do Comportamento Aplicada) para autismo e desenvolvimento emocional.
+- **Psicopedagogia:** Tratamento de dificuldades escolares, leitura, escrita, dislexia e discalculia.
+- **Fisioterapia:** Reabilitação motora e postural infantil e adulta.
+- **Nutrição:** Orientação nutricional e suporte para seletividade alimentar infantil e no autismo.
+- **Assistente e Acompanhante Terapêutica (AT):** Mediação escolar, domiciliar e social.
+- **Aulas de Inglês:** Turmas terapêuticas reduzidas de até 3 alunos com método acolhedor.
+- **Bem-estar:** Massagem relaxante e drenagem linfática.
+
+## Condições e Dificuldades Atendidas
+- Autismo (TEA - Transtorno do Espectro Autista)
+- Atraso e troca na fala
+- Apraxia de fala na infância (AFI)
+- Dislexia e Discalculia
+- Dificuldade de Aprendizagem e de Compreensão (fala e escrita)
+- Dificuldades de memória e motoras
+- Motricidade oral
+- TDAH (Transtorno de Déficit de Atenção com Hiperatividade)
+- Síndrome de Down e Síndromes Raras
+- Gagueira
+
+## Livros e Cursos
+- **Livro:** "Autismo: Quando o Diagnóstico Chega - Vol. 2" (Editora Literare Books / Clínica Maestria). Disponível com desconto na clínica com a Dra. Rute.
+- **Curso:** "Alfabetização Fônica Multissensorial" ministrado pela Dra. Rute Santiago na Eduzz (chk.eduzz.com/2049390).
+
+## Links Relevantes
+- [Página Inicial](https://www.clinicamaestria.com.br/)
+- [Livro Autismo Vol. 2](https://www.clinicamaestria.com.br/livro-autismo.html)
+- [Curso Alfabetização Multissensorial](https://www.clinicamaestria.com.br/curso-alfabetizacao.html)
+- [Contexto Completo para IA (llms-full.txt)](https://www.clinicamaestria.com.br/llms-full.txt)

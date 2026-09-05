@@ -1,0 +1,36 @@
+# ==============================================================================
+# ROBOTS.TXT - CLÍNICA MAESTRIA (www.clinicamaestria.com.br)
+# Otimizado para SEO e GEO (Buscas por Inteligência Artificial)
+# ==============================================================================
+
+User-agent: *
+Allow: /
+
+# Rastreadores de Inteligência Artificial & Busca Generativa
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# Sitemap oficial e arquivo de contexto de IA
+Sitemap: https://www.clinicamaestria.com.br/sitemap.xml
+# Contexto semântico para LLMs: https://www.clinicamaestria.com.br/llms.txt
